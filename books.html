@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المزن - نماذج كتب مخصصة</title>
+<meta name="claude:search" content="نماذج كتب إهداء عربية مخصصة بستايل الكولاج القديم: ورق معتّق، نوتة موسيقية ممزقة، زهور مرسومة، ورسائل بخط نسخ. أربعة كتب كاملة من ست صفحات: رسالة السنة الجديدة، كتاب الأم، ذكرى الزواج، وعيد ميلاد صديقة. تتقلب الصفحات أفقياً مثل الكتاب، وفيها مكان لرمز أغنية.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3efe8,#171112);--ink:light-dark(#2a2224,#f0e9e2);--soft:light-dark(#6b5e58,#b9aca4);--main:#2b0003;--gold:#e8cf9c;--line:light-dark(#ddd2c4,#3a2c2c);--acc:#7a1e3a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Cairo",Tahoma,sans-serif;overflow-x:clip}
+header{background:var(--main);color:#efe4d6;padding:22px 0 26px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.brand{font-family:"Aref Ruqaa",serif;font-weight:700;color:var(--gold);font-size:26px;text-decoration:none}
+h1{font-family:"Aref Ruqaa",serif;font-size:clamp(34px,6vw,50px);line-height:1.1;margin:6px 0 8px;font-weight:700;color:var(--gold)}
+header p{margin:0;opacity:.88;max-width:42em}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.tab{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.tab[aria-selected=true]{background:var(--main);border-color:var(--main);color:var(--gold)}
+.tab:focus-visible,.nb:focus-visible,.shelf:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.info{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 14px}
+.info h2{font-family:"Aref Ruqaa",serif;font-size:30px;margin:0;line-height:1.2}
+.info p{margin:0;color:var(--soft)}
+.nav{display:flex;gap:8px;align-items:center}
+.nav span{color:var(--soft);font-size:14px;min-width:4.5em;text-align:center}
+.nb{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.shelf{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 22px}
+.slot{flex:0 0 min(86vw,440px);scroll-snap-align:center}
+.cap{font-size:14px;color:var(--soft);margin-top:8px;text-align:center}
+.pg{aspect-ratio:148/210;container-type:inline-size;border-radius:3px;box-shadow:0 14px 34px rgba(0,0,0,.22),0 2px 4px rgba(0,0,0,.12);background:#ddd}
+
+.pg{position:relative;overflow:hidden;color:#2b2520}
+.pg>img.bg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.t{position:absolute}
+.ruq{font-family:"Aref Ruqaa",serif;line-height:1.3}
+.nas{font-family:"Amiri",serif}
+.cv-title{top:14%;right:7%;width:62%;font-size:10.6cqw;font-weight:700;text-align:right;transform:rotate(-2deg);line-height:1.28}
+.cv-song{top:12%;left:6%;width:24%;font-size:5cqw;text-align:center;line-height:1.55}
+.cv-song em{font-style:normal;color:var(--acc)}
+.cv-to{top:87.5%;left:5%;width:50%;font-size:6cqw;text-align:center}
+.ded{top:33%;left:12%;right:12%;text-align:center;font-family:"Amiri",serif;font-size:5.2cqw;line-height:1.9}
+.ded .big,.cl .big{font-family:"Aref Ruqaa",serif;font-weight:700;font-size:7.2cqw;line-height:1.5;margin:0 0 3cqw}
+.ded p{margin:0 0 3cqw}
+.ded .sig{font-family:"Aref Ruqaa",serif;font-size:6cqw;margin-top:7cqw;color:var(--acc)}
+.ded small{font-family:"Amiri",serif;font-size:3.6cqw;color:#5d5248}
+.letter{top:7.5%;right:10%;left:10%;font-family:"Amiri",serif;font-size:3.85cqw;line-height:1.9;text-align:justify}
+.letter.cont{top:12%}
+.letter .hi{font-size:3.7cqw;margin:0 0 3.2cqw}
+.letter h3{font-size:4.7cqw;font-weight:700;margin:0 0 2.4cqw;line-height:1.55}
+.letter p{margin:0 0 2.6cqw}
+.letter .sig{font-family:"Aref Ruqaa",serif;font-size:6cqw;text-align:left;margin-top:3cqw;line-height:1.35;color:var(--acc)}
+.lh{top:9%;right:9%;width:56%;font-size:7.4cqw;font-weight:700;text-align:right}
+.list{top:24%;right:10%;left:10%;font-family:"Amiri",serif;font-size:4.3cqw;line-height:1.6;margin:0;padding:0;list-style:none}
+.list li{padding:1.8cqw 0 1.8cqw;border-bottom:.3cqw dashed rgba(60,45,35,.35);display:flex;gap:2.4cqw}
+.list li b{font-family:"Aref Ruqaa",serif;color:var(--acc);flex:none;width:5cqw}
+.th{top:8%;left:10%;right:10%;font-size:8cqw;font-weight:700;text-align:center}
+.tl{top:21%;right:12%;left:12%;font-family:"Amiri",serif;border-right:.5cqw solid rgba(80,50,40,.35);padding-right:5cqw}
+.tl div{position:relative;margin:0 0 2.6cqw}
+.tl div::before{content:"";position:absolute;right:-6.6cqw;top:2cqw;width:2.6cqw;height:2.6cqw;border-radius:50%;background:var(--acc)}
+.tl b{display:block;font-family:"Aref Ruqaa",serif;font-size:4.6cqw;color:var(--acc);line-height:1.3}
+.tl span{font-size:4.2cqw;line-height:1.5}
+.tk{top:83.2%;left:25%;width:36%;text-align:center;font-family:"Amiri",serif;font-size:3.2cqw;line-height:1.45;transform:rotate(-3deg);color:#5a2020}
+.tk b{font-family:"Aref Ruqaa",serif;font-size:4.2cqw;font-weight:700}
+.ph{font-family:"Amiri",serif;font-size:3.6cqw;color:#6b5d4f;text-align:center;width:30%}
+.pcap{font-family:"Aref Ruqaa",serif;font-size:5cqw;text-align:center;width:36%;color:#3b302a}
+.pt{top:88%;right:8%;width:60%;font-size:7cqw;font-weight:700;text-align:center}
+.cl{left:10%;right:10%;text-align:center}
+.cl .big{margin:0}
+.seal{font-family:"Aref Ruqaa",serif;font-weight:700;font-size:5.4cqw;color:#f3dccb;text-align:center;width:16%;left:42%;letter-spacing:.6cqw}
+.date{font-family:"Amiri",serif;font-size:4cqw;color:#5d5248;text-align:center;left:20%;right:20%}
+.qr{left:32%;width:36%;text-align:center}
+.qr .ruq{font-size:4.6cqw;line-height:1.4;margin-bottom:2cqw}
+.qr .box{box-sizing:content-box;margin:0 8.9cqw 0 0;width:17cqw;height:12.5cqw;padding-top:4.5cqw;border:.6cqw dashed #6b5d4f;border-radius:1.6cqw;font-family:"Amiri",serif;font-size:3cqw;line-height:1.4;color:#6b5d4f;background:rgba(255,255,255,.28);display:block;text-align:center}
+
+.edit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 18px}
+.edit div{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.edit b{display:block;color:var(--acc);margin-bottom:2px}
+.edit p{margin:0;color:var(--soft);font-size:15px}
+h3.sec{font-family:"Aref Ruqaa",serif;font-size:26px;margin:18px 0 6px}
+.foot{font-size:13px;color:var(--soft);margin:6px 0 40px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .edit b{color:#e39aac}}
+:root[data-theme=dark] .edit b{color:#e39aac}
+@media(max-width:760px){.edit{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">→ المُزن</a>
+    <h1>نماذج من كتب الإهداء</h1>
+    <p>أربعة كتب كاملة، كل كتاب ست صفحات: غلاف، إهداء، رسالة، صفحة خاصة، وختام فيه رمز أغنيتكم. يوصلك ملف PDF تقلّبه في الجوال، وجاهز للطباعة بمقاس A5.</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="info"><div><h2 id="bName"></h2><p id="bDesc"></p></div><div class="nav"><button class="nb" id="prev" aria-label="الصفحة السابقة">→</button><span id="pos"></span><button class="nb" id="next" aria-label="الصفحة التالية">←</button></div></div>
+  <div class="shelf" id="shelf" tabindex="0" aria-label="صفحات الكتاب"></div>
+  <h3 class="sec">كل كتاب يتفصّل على صاحبه</h3>
+  <div class="edit">
+    <div><b>الأسماء والعنوان</b><p>اسم المُهدى إليه على الغلاف، واسم المُهدي في الإهداء والتوقيع، وعنوان من اختيارك.</p></div>
+    <div><b>الرسالة</b><p>تُكتب من قصتكم: الذكريات، المواقف، والكلمات التي تحبون تسمعوها.</p></div>
+    <div><b>الأغنية</b><p>نحط رمز QR لأغنيتكم في صفحة الختام، يمسحه بالجوال ويسمعها.</p></div>
+    <div><b>الصفحة الخاصة</b><p>قائمة أشياء تحبها فيه، أو دعوات، أو تواريخكم، أو صوركم.</p></div>
+    <div><b>الألوان والورد</b><p>أخضر زيتي، بيج، أزرق رمادي، أو وردي، مع ورد يناسب المناسبة.</p></div>
+    <div><b>عدد الصفحات</b><p>ست صفحات أساسية، وتقدر تزيد صفحات رسائل أو صور.</p></div>
+  </div>
+  <p class="foot">الأسماء والتواريخ والنصوص في النماذج للعرض فقط.</p>
+</main>
+<script>
+{
+const BOOKS=[{"id": "lujain", "tab": "رسالة السنة الجديدة", "occ": "هدية رأس السنة، من زوج أو خطيب", "acc": "#7a1e3a", "pages": [{"img": "lujain-1.jpg", "cap": "الغلاف", "html": "<div class=\"t ruq cv-title\">بين عامٍ وعام<br>أُحبّكِ أكثر</div><div class=\"t ruq cv-song\">اضغطي<br>هـنـا<br>لسماع<br><em>أغنيتنا</em></div><div class=\"t ruq cv-to\">إلى لُجين</div>"}, {"img": "lujain-2.jpg", "cap": "الإهداء", "html": "<div class=\"t ded\"><p class=\"big\">إلى لُجين،</p><p>التي صار لكلّ بدايةٍ معها<br>طعمُ البيت.</p><p class=\"sig\">من ياسر<br><small>ليلة رأس السنة ٢٠٢٧</small></p></div>"}, {"img": "lujain-3.jpg", "cap": "الرسالة", "html": "<div class=\"t letter\"><div class=\"hi\">مساء الخير يا لُجين،</div><h3>إلى رفيقة الأعوام كلّها، وأجملِ ما فيها</h3><p>ها هو عامٌ يطوي أوراقه الأخيرة، وآخر يقف على الباب ينتظر أن ندخله معًا. وقبل أن تدقّ الساعة منتصف الليل، أردتُ أن أكتب لكِ ما لا تتّسع له الأحاديث العابرة، وما لا يُقال على عجل.</p><p>مرّ هذا العام بكلّ ما فيه: أيامٌ ضحكنا فيها حتى نسينا التعب، وأيامٌ ثقيلة لم يكن يخفّفها عنّي إلا صوتكِ وأنتِ تقولين: «ستمرّ». وقد مرّت فعلًا، لأنكِ كنتِ بجانبي. كنتِ الطمأنينة حين ارتبكتُ، والضوء حين أظلمت الطرق، والبيتَ الذي أعود إليه مهما ابتعدت.</p><p>أتعلمين يا لُجين؟ لم أعد أعدّ السنين بالأرقام. صرتُ أعدّها بالمرّات التي ابتسمتِ فيها، وبالفناجين التي شربناها على الشرفة، وبالأحلام الصغيرة التي رسمناها على مهل. وكلّ عامٍ معكِ يضيف إلى قلبي مساحةً لم أكن أعرف أنها موجودة.</p></div>"}, {"img": "lujain-4.jpg", "cap": "الرسالة", "html": "<div class=\"t letter cont\"><p>وفي هذه الليلة لا أطلب من العام الجديد كثيرًا. أطلب فقط أن يبقى صوتكِ أوّل ما أسمعه في الصباح، وأن تبقى يدكِ في يدي حين نعبر الأيام، سهلَها وصعبَها. أطلب أن نكبر معًا دون أن يكبر بيننا شيءٌ من الغياب، وأن نبقى كما نحن: نختلف قليلًا، ونضحك كثيرًا، ونعود دائمًا إلى بعضنا.</p><p>أعدكِ أن أكون لكِ كما كنتِ لي: سندًا لا يميل، وصدرًا يتّسع، وقلبًا يعرف طريقه إليكِ في كلّ مرّة. أعدكِ أن أتذكّر التفاصيل التي تحبّينها، وأن أنسى ما يُتعبكِ، وأن أصنع لكِ من هذا العام ذكرياتٍ تستحقّين أن تحتفظي بها.</p><p>وإن سألني أحدٌ يومًا عن أجمل ما منحتني إيّاه الحياة، فلن أفكّر طويلًا. سأقول: منحتني لُجين… والباقي تفاصيل.</p><p>كلّ عامٍ وأنتِ عامي كلّه،</p><div class=\"sig\">ياسر</div></div>"}, {"img": "lujain-5.jpg", "cap": "صفحة خاصة", "html": "<div class=\"t ruq lh\">أشياء صغيرة أُحبّها فيكِ</div><ul class=\"t list\"><li><b>١</b><span>ضحكتكِ حين تحاولين إخفاءها ولا تقدرين.</span></li><li><b>٢</b><span>طريقتكِ في نطق اسمي حين تكونين متعبة.</span></li><li><b>٣</b><span>أنكِ تتذكّرين مناسبات الجميع، وتنسين نفسكِ.</span></li><li><b>٤</b><span>رسائلكِ الصباحية التي تبدأ دائمًا بسؤالٍ عن نومي.</span></li><li><b>٥</b><span>صبركِ عليّ حين أكون صعبًا.</span></li><li><b>٦</b><span>قهوتكِ التي لا يشبهها شيء.</span></li><li><b>٧</b><span>أنكِ تجعلين أيّ مكانٍ بيتًا.</span></li><li><b>٨</b><span>أنكِ أنتِ… ببساطة.</span></li></ul>"}, {"img": "lujain-6.jpg", "cap": "الختام", "html": "<div class=\"t cl\" style=\"top:15%\"><p class=\"big\">وفي كلّ عامٍ جديد،<br>سأختاركِ من جديد.</p></div><div class=\"t seal\" style=\"top:54%\">ل ي</div><div class=\"t date\" style=\"top:68.3%\">١ يناير ٢٠٢٧</div><div class=\"t qr\" style=\"top:75%\"><div class=\"ruq\">امسحي الرمز<br>لسماع أغنيتنا</div><div class=\"box\">رمز<br>الأغنية</div></div>"}]}, {"id": "umm", "tab": "كتاب الأم", "occ": "عيد الأم أو أي مناسبة، من ابن أو ابنة", "acc": "#8c2d45", "pages": [{"img": "umm-1.jpg", "cap": "الغلاف", "html": "<div class=\"t ruq cv-title\">أمي..<br>أوّلُ الحكاية</div><div class=\"t ruq cv-song\">اضغطي<br>هـنـا<br>لسماع<br><em>الأغنية</em></div><div class=\"t ruq cv-to\">إلى أمي الغالية، أم فهد</div>"}, {"img": "umm-2.jpg", "cap": "الإهداء", "html": "<div class=\"t ded\"><p class=\"big\">إلى التي علّمتني الحروف الأولى،</p><p>ثم صارت كلّ الحروف<br>لا تكفيها.</p><p class=\"sig\">ابنتكِ ريم</p></div>"}, {"img": "umm-3.jpg", "cap": "الرسالة", "html": "<div class=\"t letter\"><div class=\"hi\">يا أمي الغالية،</div><h3>يا أوّل وجهٍ رأيته، وأجمل دعاءٍ سمعته</h3><p>أكتب إليكِ اليوم وأنا أعرف أنّ الكلمات ستقف عاجزة، كما وقفت دائمًا أمام عطائكِ. فكيف يُشكر من أعطى العمر كلّه ولم ينتظر شيئًا؟ وكيف يُوصف حبٌّ كان قبل أن أفهم معنى الحب؟</p><p>أتذكّر يديكِ وهما تضفران شعري كلّ صباحٍ على عجل، وصوتكِ وهو يناديني من المطبخ، ورائحة البيت حين تعودين محمّلةً بأشياء صغيرة تحبّها قلوبنا. أتذكّر سهركِ حين كنتُ مريضة، وكيف كنتِ تقولين إنكِ لستِ متعبة، وعيناكِ تقولان غير ذلك.</p><p>كبرتُ يا أمي، وصار لي بيتٌ وأيامٌ مزدحمة، لكنّني كلّما ضاقت بي الدنيا عدتُ طفلةً تبحث عن حضنكِ. وما زلتُ حتى اليوم، حين أنجح في شيء، أوّل ما أفكّر فيه: هل ستفرح أمي؟</p></div>"}, {"img": "umm-4.jpg", "cap": "الرسالة", "html": "<div class=\"t letter cont\" style=\"font-size:3.7cqw\"><p>كلّ ما فيّ من خيرٍ هو منكِ. صبري تعلّمته من صبركِ، ولطفي مع الناس رأيته أوّلًا في عينيكِ وأنتِ تستقبلين الضيوف، وإيماني بأنّ الغد أجمل زرعتِه فيّ بدعواتكِ التي لم تنقطع.</p><p>سامحيني على كلّ مرّةٍ تأخّرتُ فيها عن الاتصال، وعلى كلّ كلمةٍ قلتها في لحظة تعب، وعلى كلّ يومٍ ظننتُ فيه أنّ الوقت معكِ طويل. أعرف الآن أنّ أثمن ما أملك هو الساعات التي أجلس فيها بجانبكِ، أسمع حكاياتكِ القديمة للمرّة العاشرة، وأضحك كأنني أسمعها لأوّل مرّة.</p><p>أسأل الله أن يطيل عمركِ في صحةٍ وعافية، وأن يقرّ عينكِ بنا كما أقررتِ أعيننا بكِ.</p><p>أحبّكِ يا أمي، أكثر ممّا تقوله هذه الورقة، وأكثر ممّا سأقوله في عمري كلّه.</p><div class=\"sig\">ابنتكِ المحبّة<br>ريم</div></div>"}, {"img": "umm-5.jpg", "cap": "صفحة خاصة", "html": "<div class=\"t ruq lh\">أشياء علّمتِني إيّاها</div><ul class=\"t list\"><li><b>١</b><span>أنّ البيت ليس جدرانًا، بل قلبٌ ينتظرك.</span></li><li><b>٢</b><span>أنّ الكلمة الطيبة تفتح الأبواب المغلقة.</span></li><li><b>٣</b><span>أن أبدأ يومي بـ«بسم الله» وأختمه بـ«الحمد لله».</span></li><li><b>٤</b><span>أنّ الصبر ليس ضعفًا.</span></li><li><b>٥</b><span>أنّ للضيف حقًّا، وللجار حقًّا، وللنفس حقًّا.</span></li><li><b>٦</b><span>أنّ الدعاء في الغياب أصدقُ الحب.</span></li><li><b>٧</b><span>أنّ الفرح يكبر حين نقتسمه.</span></li></ul>"}, {"img": "umm-6.jpg", "cap": "الختام", "html": "<div class=\"t cl\" style=\"top:11%\"><p class=\"big\">ستبقين أوّلَ الحكاية،<br>وأجملَ ما فيها.</p></div><div class=\"t ph\" style=\"top:45%;left:35%;transform:rotate(-3deg)\">صورتكم هنا</div><div class=\"t pcap\" style=\"top:64.6%;left:32%;transform:rotate(-3deg)\">صورتنا معًا</div><div class=\"t qr\" style=\"top:74%\"><div class=\"ruq\">امسحي الرمز<br>لسماع الأغنية</div><div class=\"box\">رمز<br>الأغنية</div></div>"}]}, {"id": "abdullah", "tab": "ذكرى الزواج", "occ": "ذكرى زواج، من زوجة لزوجها", "acc": "#6e1424", "pages": [{"img": "abdullah-1.jpg", "cap": "الغلاف", "html": "<div class=\"t ruq cv-title\">سنةٌ أولى..<br>والعمرُ معك</div><div class=\"t ruq cv-song\">اضغط<br>هـنـا<br>لسماع<br><em>أغنيتنا</em></div><div class=\"t ruq cv-to\">إلى عبدالله</div>"}, {"img": "abdullah-2.jpg", "cap": "الإهداء", "html": "<div class=\"t ded\"><p class=\"big\">إلى عبدالله،</p><p>في ذكرى اليوم الذي صار فيه اسمي<br>يُكتب بجانب اسمك.</p><p class=\"sig\">هيا<br><small>٢٠ مارس ٢٠٢٧</small></p></div>"}, {"img": "abdullah-3.jpg", "cap": "الرسالة", "html": "<div class=\"t letter\"><div class=\"hi\">إلى زوجي الحبيب،</div><h3>سنةٌ مرّت كأنها يوم، ويومٌ معك يساوي سنة</h3><p>أكتب إليك في ذكرى عامنا الأول، وأنا ما زلتُ أتعجّب كيف مرّ بهذه السرعة. كأنّ ليلة زفافنا كانت البارحة: ارتباكي، وابتسامتك التي طمأنتني، والدعوات التي ملأت المكان. يومها لم أكن أعرف كيف ستكون الحياة معك، أمّا اليوم فلا أعرف كيف كانت قبلك.</p><p>علّمتني هذه السنة أنّ الحبّ ليس كلامًا كبيرًا، بل تفاصيل صغيرة تتكرّر كلّ يوم: أن تسألني إن أكلت، وأن تتذكّر ما أحبّ دون أن أقول، وأن تعود من عملك متعبًا ثم تجد طاقةً لتضحكني. علّمتني أنّ البيت يُبنى بالصبر قبل الأثاث، وبالكلمة الطيبة قبل الهدايا.</p><p>اختلفنا أحيانًا، نعم، لكنّنا كنّا نعرف دائمًا طريق العودة. وكلّ خلافٍ صغير كان يكشف لي جانبًا جديدًا من قلبك الكبير.</p></div>"}, {"img": "abdullah-4.jpg", "cap": "الرسالة", "html": "<div class=\"t letter cont\" style=\"font-size:3.75cqw\"><p>شكرًا لأنك كنتَ السند في الأيام التي لم أقوَ فيها على شيء، ولأنك احتملتَ تقلّب مزاجي بابتسامة، ولأنك جعلتَ أهلي أهلك، وجعلتني أشعر أنّ لي في هذا العالم مكانًا لا يأخذه أحد.</p><p>أحبّ صوتك حين تقرأ القرآن في الفجر، وأحبّ حماسك حين تحكي عن أحلامك، وأحبّ أن أكون جزءًا منها. وأعدك أن أكون لك الرفيقة التي تستحقّها: أشدّ على يدك حين تتعب، وأفرح لفرحك كأنه فرحي، وأحفظ بيتنا دافئًا مهما اشتدّ البرد خارجه.</p><p>نحن في أوّل الطريق، وأمامنا أعوامٌ كثيرة بإذن الله. لكنّني مطمئنّة، لأنني أعرف أنني سأمشيها معك.</p><p>كلّ عامٍ ونحن معًا، أقربَ وأجمل،</p><div class=\"sig\">زوجتك المحبّة<br>هيا</div></div>"}, {"img": "abdullah-5.jpg", "cap": "صفحة التواريخ", "html": "<div class=\"t ruq th\">تواريخُ صنعتنا</div><div class=\"t tl\"><div><b>٢ يناير ٢٠٢٦</b><span>أوّل مرّةٍ سمعتُ فيها صوتك.</span></div><div><b>٢٠ فبراير ٢٠٢٦</b><span>يوم الملكة، وأوّل «مبروك» لنا.</span></div><div><b>٢٠ مارس ٢٠٢٦</b><span>ليلة العمر.</span></div><div><b>يونيو ٢٠٢٦</b><span>أوّل سفرٍ معًا، وأوّل صورةٍ لنا على البحر.</span></div><div><b>نوفمبر ٢٠٢٦</b><span>أوّل شتاءٍ في بيتنا.</span></div><div><b>٢٠ مارس ٢٠٢٧</b><span>وهنا نبدأ عامنا الثاني.</span></div></div><div class=\"t tk\">تذكرة ذهابٍ بلا عودة<br><b>إلى: العمر كلّه</b></div>"}, {"img": "abdullah-6.jpg", "cap": "الختام", "html": "<div class=\"t cl\" style=\"top:15%\"><p class=\"big\">لو عاد بي الزمن ألف مرّة،<br>لاخترتُك في كلّ مرّة.</p></div><div class=\"t seal\" style=\"top:54%\">ع ه</div><div class=\"t qr\" style=\"top:75%\"><div class=\"ruq\">امسح الرمز<br>لسماع أغنيتنا</div><div class=\"box\">رمز<br>الأغنية</div></div>"}]}, {"id": "dana", "tab": "عيد ميلاد صديقة", "occ": "عيد ميلاد، من صديقة لصديقتها", "acc": "#a52c5c", "pages": [{"img": "dana-1.jpg", "cap": "الغلاف", "html": "<div class=\"t ruq cv-title\">عيدُ ميلادِكِ<br>عيدٌ لقلبي أيضًا</div><div class=\"t ruq cv-song\">اضغطي<br>هـنـا<br>لسماع<br><em>الأغنية</em></div><div class=\"t ruq cv-to\">إلى دانة</div>"}, {"img": "dana-2.jpg", "cap": "الإهداء", "html": "<div class=\"t ded\"><p class=\"big\">إلى دانة،</p><p>في يومكِ الذي يستحقّ أن يُحتفل به<br>أكثر من مرّةٍ في السنة.</p><p class=\"sig\">صديقتكِ جود</p></div>"}, {"img": "dana-3.jpg", "cap": "الرسالة", "html": "<div class=\"t letter\" style=\"font-size:3.6cqw\"><div class=\"hi\">صباح الورد يا دانة،</div><h3>إلى صديقة العمر، التي لا يكتمل الفرح دونها</h3><p>في مثل هذا اليوم جاءت إلى الدنيا بنتٌ ستصبح بعد سنواتٍ أقرب الناس إلى قلبي. ولو عرفتُ يومها، لاحتفلتُ بكِ قبل أن ألقاكِ.</p><p>أتذكّر أوّل يومٍ تعارفنا فيه، وكيف تحوّلت الكلمة الأولى إلى ضحكة، والضحكة إلى صداقةٍ لا تشبه غيرها. من يومها وأنتِ أوّل من أخبره حين يحدث شيءٌ جميل، وأوّل من أتّصل به حين يضيق صدري. تعرفين متى أحتاج الكلام، ومتى أحتاج أن تجلسي بجانبي بصمت.</p><p>شكرًا لأنكِ تفرحين لفرحي كأنه فرحكِ، ولأنكِ تقولين لي الحقيقة حتى حين لا أحبّ سماعها، ولأنكِ بقيتِ رغم المسافات والانشغال والسنين.</p><p>كلّ عامٍ وأنتِ أجمل صدفةٍ في حياتي،</p><div class=\"sig\">جود</div></div>"}, {"img": "dana-4.jpg", "cap": "صفحة خاصة", "html": "<div class=\"t ruq lh\">أمنياتي لكِ في عامكِ الجديد</div><ul class=\"t list\"><li><b>١</b><span>أن تبدئي كلّ صباحٍ بخبرٍ يفرحكِ.</span></li><li><b>٢</b><span>أن يتحقّق ذلك الحلم الذي تخبّئينه.</span></li><li><b>٣</b><span>أن تجدي وقتًا لنفسكِ، ولكتابٍ تحبّينه.</span></li><li><b>٤</b><span>أن تسافري إلى المكان الذي تحلمين به، وتأخذيني معكِ.</span></li><li><b>٥</b><span>أن يبقى قلبكِ خفيفًا مهما ثقلت الأيام.</span></li><li><b>٦</b><span>أن نضحك معًا حتى تدمع أعيننا، مرّاتٍ كثيرة.</span></li></ul>"}, {"img": "dana-5.jpg", "cap": "صفحة الصور", "html": "<div class=\"t ph\" style=\"top:28%;left:21%;transform:rotate(-6deg)\">صورتكما هنا</div><div class=\"t pcap\" style=\"top:44.6%;left:18%;transform:rotate(-6deg)\">أوّل صورةٍ لنا</div><div class=\"t ph\" style=\"top:60%;left:48%;transform:rotate(5deg)\">صورتكما هنا</div><div class=\"t pcap\" style=\"top:75.6%;left:45%;transform:rotate(5deg)\">آخر ضحكة</div><div class=\"t ruq pt\">ذكرياتٌ لا تُنسى</div>"}, {"img": "dana-6.jpg", "cap": "الختام", "html": "<div class=\"t cl\" style=\"top:14%\"><p class=\"big\">ابقَي كما أنتِ،<br>فالعالم أجمل بكِ.</p></div><div class=\"t qr\" style=\"top:72%\"><div class=\"ruq\">امسحي الرمز<br>لسماع الأغنية</div><div class=\"box\">رمز<br>الأغنية</div></div>"}]}];
+const $=i=>document.getElementById(i);
+let cur=0;
+function show(i){
+  cur=i;const b=BOOKS[i];
+  document.documentElement.style.setProperty("--acc",b.acc);
+  $("tabs").innerHTML=BOOKS.map((x,k)=>`<button class="tab" role="tab" aria-selected="${k===i}" data-i="${k}">${x.tab}</button>`).join("");
+  $("bName").textContent=b.tab;$("bDesc").textContent=b.occ+" · "+b.pages.length+" صفحات";
+  $("shelf").innerHTML=b.pages.map((p,k)=>`<div class="slot"><div class="pg"><img class="bg" src="${p.img}" alt="" ${k>1?'loading="lazy"':''}>${p.html}</div><div class="cap">${k+1} · ${p.cap}</div></div>`).join("");
+  $("shelf").scrollTo({left:0});
+  pos();
+  try{history.replaceState(null,"","#"+b.id)}catch(e){}
+}
+function idx(){const s=$("shelf"),w=(s.firstElementChild?.offsetWidth||400)+22;return Math.round(Math.abs(s.scrollLeft)/w)}
+function pos(){$("pos").textContent=(idx()+1)+" / "+BOOKS[cur].pages.length}
+function go(d){const s=$("shelf"),n=Math.max(0,Math.min(s.children.length-1,idx()+d));s.children[n].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})}
+$("tabs").addEventListener("click",e=>{const t=e.target.closest("[data-i]");if(t)show(+t.dataset.i)});
+$("next").addEventListener("click",()=>go(1));
+$("prev").addEventListener("click",()=>go(-1));
+$("shelf").addEventListener("scroll",()=>pos(),{passive:true});
+$("shelf").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});
+const h=location.hash.slice(1),k=BOOKS.findIndex(b=>b.id===h);
+show(k<0?0:k);
+addEventListener("hashchange",()=>{const k=BOOKS.findIndex(b=>b.id===location.hash.slice(1));if(k>=0&&k!==cur)show(k)});
+}
+</script>
+</body>
+</html>
