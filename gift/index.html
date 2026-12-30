@@ -74,13 +74,14 @@ const LETTER = `إلى من أحبّها في كلّ عام، وكأنني أح�
 وفي بداية هذا العام، أودّ أن أخبركِ بأنّني لا أريد من السنين كثرتها، بل أريدها برفقتكِ. أريد أن يمرّ العمر ونحن نكتشف في بعضنا أسبابًا جديدة للحب، وأن نشيب ونحن نحمل في قلوبنا دهشة اللقاء الأول، وأن تبقى يدكِ في يدي مهما تبدّلت بنا الأحوال. أعشقكِ إلى الحدّ الذي يجعلني أرى في سعادتكِ غايتي، وفي حزنكِ وجعًا يخصّني، وفي تفاصيلكِ الصغيرة عالمًا لا أملّ تأمّله. فما عدتِ جزءًا من حياتي فحسب، بل أصبحتِ المعنى الذي يمنح حياتي قيمتها، والحنان الذي ألوذ به من قسوة العالم. ولو خُيّرت بين أن أعيش ألف عامٍ دونكِ، أو عامًا واحدًا بقربكِ، لاخترت عامًا تكونين فيه لي رفيقة العمر، وحبيبة الروح، وأنيسة القلب.`;
 // ====================
 const $=s=>document.querySelector(s), R=Math.random;
+const CAPTIONS=['الأميرة ست البنات','متوجه بالتاج والجمال','غير دلالك ما لي وصال','ملكه في الجمال','ومهندسه يا ناس كمان'];
 const ph=$('#photos');
 for(let i=0;i<PHOTOS.length;i++){
   const f=document.createElement('figure'), m=document.createElement('img');
   m.alt='memory '+(i+1);
   m.src=PHOTOS[i]||'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="hsl(${330+i*9},60%,85%)"/><path d="M50 72C10 46 30 18 50 36C70 18 90 46 50 72Z" fill="#fff"/></svg>`);
   const w=document.createElement('div'); w.append(m); f.append(w);
-  if(i===0){const cap=document.createElement('figcaption'); cap.setAttribute('dir','rtl'); cap.setAttribute('lang','ar'); cap.textContent='الأميرة ست البنات'; f.append(cap);}
+  if(CAPTIONS[i]){const cap=document.createElement('figcaption'); cap.setAttribute('dir','rtl'); cap.setAttribute('lang','ar'); cap.textContent=CAPTIONS[i]; f.append(cap);}
   ph.append(f);
 }
 for(let i=0;i<26;i++){
